@@ -1,4 +1,4 @@
-# Hermes
+# Mercury
 
 A memecoin copy-trading bot for Solana that runs on your own computer (Mac or Windows).
 
@@ -11,7 +11,7 @@ A memecoin copy-trading bot for Solana that runs on your own computer (Mac or Wi
 - Shows everything on a dashboard, with Mac notifications for every buy and sell.
 
 ## Setup
-1. Mac: open the `.dmg`, drag **Hermes** to Applications, then right-click it → **Open** → **Open** (not signed by Apple). Windows: run the `Setup .exe`; if SmartScreen warns, choose **More info → Run anyway** (not signed).
+1. Mac: open the `.dmg`, drag **Mercury** to Applications, then right-click it → **Open** → **Open** (not signed by Apple). Windows: run the `Setup .exe`; if SmartScreen warns, choose **More info → Run anyway** (not signed).
 2. On first launch, enter your keys. Each field links to where to get it:
    - a Solana wallet private key: use a wallet that holds only what the bot may trade;
    - a StalkChain API key: your plan must include the live trade feed;
