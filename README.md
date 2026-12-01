@@ -1,4 +1,4 @@
-# Memebot
+# Copycat
 
 A memecoin copy-trading bot for Solana that runs on your own Mac.
 
@@ -11,7 +11,7 @@ A memecoin copy-trading bot for Solana that runs on your own Mac.
 - Shows everything on a dashboard, with Mac notifications for every buy and sell.
 
 ## Setup
-1. Download the `.dmg`, drag **Memebot** to Applications, then right-click it → **Open** → **Open** (the app is not signed by Apple).
+1. Download the `.dmg`, drag **Copycat** to Applications, then right-click it → **Open** → **Open** (the app is not signed by Apple).
 2. On first launch, enter your keys. Each field links to where to get it:
    - a Solana wallet private key: use a wallet that holds only what the bot may trade;
    - a StalkChain API key: your plan must include the live trade feed;
